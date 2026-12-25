@@ -1,0 +1,5 @@
+{
+  "image": "https://microsoft.com",
+  "postCreateCommand": "curl -fsSL https://ollama.com | sh && pip install ollama",
+  "postStartCommand": "nohup ollama serve > /tmp/ollama.log 2>&1 &"
+}
