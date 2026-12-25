@@ -2,6 +2,6 @@
   "name": "Ollama Codespace",
   "image": "mcr.microsoft.com/devcontainers/python:3",
   "postCreateCommand": "bash .devcontainer/post-create.sh",
-  "postStartCommand": "setsid nohup ollama serve > /tmp/ollama.log 2>&1 < /dev/null &",
+  "postStartCommand": "bash .devcontainer/post-start.sh",
   "forwardPorts": [11434]
 }
