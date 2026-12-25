@@ -1,13 +1,7 @@
 {
   "image": "mcr.microsoft.com/devcontainers/python:3",
   "name": "Ollama Codespace",
-  "postCreateCommand": [ 
-  "bash",
-  "-c",
-  "curl -fsSL https://ollama.com && pip install ollama",
-  "ollama pull llama3.2:3b",
-  "pip install ollama"
-  ],
+  "postCreateCommand": "bash .devcontainer/post-create.sh"
   "postStartCommand": "nohup ollama serve > /tmp/ollama.log 2>&1 &",
   "forwardPorts": [11434]
 }
