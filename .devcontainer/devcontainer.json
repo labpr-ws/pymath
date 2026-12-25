@@ -1,5 +1,10 @@
 {
   "image": "mcr.microsoft.com/devcontainers/python:3",
-  "postCreateCommand": "curl -fsSL https://ollama.com | sh && pip install ollama",
-  "postStartCommand": "nohup ollama serve > /tmp/ollama.log 2>&1 &"
+  "name": "Ollama Codespace",
+  "features": {
+    "ghcr.io/prulloac/devcontainer-features/ollama:1": {}
+  },
+  "postCreateCommand": "ollama pull gemma:2b",
+  "postStartCommand": "nohup ollama serve > /tmp/ollama.log 2>&1 &",
+  "forwardPorts": [11434]
 }
